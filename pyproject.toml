@@ -27,7 +27,7 @@ Issues = "https://github.com/dalofa/telotjek/issues"
 
 # CLI entry point
 [project.scripts]
-telotjek = "telotjek.telotjek:main"
+telotjek = "telotjek.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
