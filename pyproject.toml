@@ -20,6 +20,9 @@ classifiers = [
 
 dependencies = ["biopython"]
 
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
 [project.urls]
 Homepage = "https://github.com/dalofa/telotjek"
 Issues = "https://github.com/dalofa/telotjek/issues"
@@ -39,5 +42,7 @@ telotjek = [
   "data/*.fasta"
 ]
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
 
 
