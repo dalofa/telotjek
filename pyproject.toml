@@ -18,7 +18,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 
-dependencies = []
+dependencies = ["biopython"]
 
 [project.urls]
 Homepage = "https://github.com/dalofa/telotjek"
